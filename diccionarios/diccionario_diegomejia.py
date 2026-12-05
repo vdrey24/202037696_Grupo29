@@ -26,7 +26,7 @@ direccion = input("Ingrese una dirección hexadecimal (0x3B, 0x3D o 0x6B): ")
 # Busca la dirección dentro del diccionario
 if direccion in registros:
     print("\nInformación del registro:")
-    
+
     for clave, valor in registros[direccion].items():
         print(f"{clave}: {valor}")
 else:

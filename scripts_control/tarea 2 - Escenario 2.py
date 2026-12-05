@@ -2,15 +2,16 @@
 # Transductor XMLP010BC71F - Diego A. Parra Candela
 
 # Umbrales tomados del datasheet del fabricante (Bar)
-PRESION_MINIMA  = 2.0      # inyectar_gas bajo este valor
-PRESION_MAXIMA  = 4.5      # abrir_escape sobre este valor
+PRESION_MINIMA = 2.0      # inyectar_gas bajo este valor
+PRESION_MAXIMA = 4.5      # abrir_escape sobre este valor
 PRESION_RUPTURA = 6.0      # umbral crítico: aborta el lazo
-TOTAL_LECTURAS  = 10       # tope de lecturas del bus
+TOTAL_LECTURAS = 10       # tope de lecturas del bus
 
 
 def monitorear(presion, etiqueta, descripcion):
     """Ejecuta el lazo de control completo para una presión inicial dada."""
-    print(f"===== Corrida {etiqueta} · {presion:.1f} Bar - {descripcion} =====")
+    print(
+        f"===== Corrida {etiqueta} · {presion:.1f} Bar - {descripcion} =====")
 
     for lectura in range(TOTAL_LECTURAS):
         print(f"Lectura {lectura+1} | Presión: {presion:.1f} Bar")

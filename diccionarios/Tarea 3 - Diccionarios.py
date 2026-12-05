@@ -21,6 +21,7 @@ NOMBRES_REGISTROS = {"caudal instantaneo": "0x01",
 # Control numerico del ciclo: evita desbordamientos
 MAX_CONSULTAS = 3
 
+
 def normalizar_entrada(texto):
     """Devuelve la clave hexadecimal a partir del
     nombre o de la direccion digitada."""
@@ -34,6 +35,7 @@ def normalizar_entrada(texto):
         return "0x" + dato.zfill(2)
     return dato
 
+
 def mostrar_registro(direccion, espec):
     """Imprime especificaciones con .get()."""
     print("\n--- REGISTRO " + direccion + " ---")
@@ -44,6 +46,7 @@ def mostrar_registro(direccion, espec):
     print("Tipo Modbus      : " +
           str(espec.get("modbus_type", "No def.")))
     print("-" * 42)
+
 
 print("=" * 54)
 print(" CONSULTA DE REGISTROS MODBUS - TUF-2000M")

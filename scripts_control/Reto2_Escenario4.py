@@ -3,7 +3,8 @@ caudal = 10.0  # valor inicial de referencia, litros por minuto
 
 for ciclo in range(50):
     if caudal > 25:
-        print(f"VALIDACIÓN: Lote descartado por turbulencia en el ciclo {ciclo + 1}")
+        print(
+            f"VALIDACIÓN: Lote descartado por turbulencia en el ciclo {ciclo + 1}")
         break
     elif caudal < 12:
         print("Ajuste: Abriendo electroválvula de entrada")
@@ -15,6 +16,7 @@ for ciclo in range(50):
         print("Ajuste: Cerrando compuerta por exceso de flujo")
         caudal -= 2.0
 else:
-    print(f"Simulación completada: se alcanzaron las {ciclo + 1} iteraciones sin turbulencia")
+    print(
+        f"Simulación completada: se alcanzaron las {ciclo + 1} iteraciones sin turbulencia")
 
 print(f"Caudal final: {caudal:.2f} L/min")
